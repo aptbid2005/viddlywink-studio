@@ -8,6 +8,8 @@
 
 Version 0.18.0, 229 MB. **This is an early test version.** It has only been used on one PC so far, so expect some rough edges. Keep your own copies of videos that matter to you.
 
+> **Windows will warn you about this app.** That is because it is not signed: a signing certificate costs money, and this is a free test version. To install it, click **More info**, then **Run anyway**. Your browser may also ask whether to keep the download. Only download it from this page.
+
 ## What it does
 
 - **Make a splat:** walk around something with your camera, and get a 3D scene you can look around in.
@@ -29,7 +31,7 @@ Your videos are worked on by your own PC. The app does not upload them.
 ## Install
 
 1. Download the installer with the link above, and open it.
-2. The app is not signed, so Windows may say **Windows protected your PC**. If you are happy to go on, click **More info**, then **Run anyway**.
+2. When Windows says **Windows protected your PC**, click **More info**, then **Run anyway**. It says this because the app is not signed.
 3. Follow the steps, then open **Viddlywink Studio**.
 4. Start with **How To**, which shows how to film for a good splat.
 
